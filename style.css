@@ -557,6 +557,23 @@ PROJECTS
 
 /* HOVER EFFECT */
 
+.hero h2{
+  font-size: 3rem;
+  color: #a0aec0;
+  font-weight: 700;
+  min-height: 60px;
+}
+
+.cursor{
+  color: #8b5cf6;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink{
+  50%{
+    opacity: 0;
+  }
+}
 .hero-btns button:hover{
   background:white;
   color:black;
